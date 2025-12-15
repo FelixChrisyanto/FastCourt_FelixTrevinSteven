@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 🔹 Nama Aplikasi -->
+    <string name="app_name">FastCourt</string>
+
+    <!-- 🔹 Teks umum -->
+    <string name="welcome_message">Selamat datang di FastCourt (Malang)!</string>
+    <string name="search_hint">Cari lapangan...</string>
+
+    <!-- 🔹 Label Menu Profil -->
+    <string name="menu_profile">Lihat Profil</string>
+    <string name="menu_history">Riwayat Reservasi</string>
+    <string name="menu_logout">Logout</string>
+
+    <!-- 🔹 Spinner Cabang Olahraga -->
+    <string-array name="cabang_olahraga">
+        <item>Semua</item>
+        <item>Futsal</item>
+        <item>Badminton</item>
+        <item>Basket</item>
+    </string-array>
+
+    <!-- 🔹 Pesan / Toast -->
+    <string name="logout_success">Logout berhasil!</string>
+    <string name="fill_all_fields">Harap isi semua kolom!</string>
+    <string name="reservation_saved">Reservasi Berhasil Disimpan!</string>
+
+    <!-- 🔹 Label tombol umum -->
+    <string name="btn_save">Simpan</string>
+    <string name="btn_reserve">Pesan Lapangan</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Daftar</string>
+
+    <!-- 🔹 Form Reservasi -->
+    <string name="form_title">Form Reservasi</string>
+    <string name="hint_name">Nama Pemesan</string>
+    <string name="hint_date">Pilih Tanggal</string>
+    <string name="hint_start_time">Jam Mulai</string>
+    <string name="hint_end_time">Jam Selesai</string>
+
+    <string name="pilih_metode">Pilih Metode Pembayaran</string>
+    <string name="metode_pembayaran">Metode Pembayaran:</string>
+    <string name="gopay">GoPay</string>
+    <string name="dana">DANA</string>
+    <string name="transfer_bank">Transfer Bank</string>
+    <string name="konfirmasi_pembayaran">Konfirmasi Pembayaran</string>
+
+
+    <!-- 🔹 Dialog Konfirmasi -->
+    <string name="dialog_confirm_title">Konfirmasi Reservasi</string>
+    <string name="dialog_confirm_message">Apakah Anda yakin ingin menyimpan reservasi ini?</string>
+    <string name="dialog_yes">Ya</string>
+    <string name="dialog_cancel">Batal</string>
+
+</resources>
